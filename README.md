@@ -64,5 +64,3 @@ Used **Linear Regression** from `scikit-learn` to train the model:
 - Jupyter Notebook
 
 
-If you have any questions or suggestions, feel free to contact me!
-
